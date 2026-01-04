@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Imagem</title>
+  <style>
+    body {
+      background-color: #3498db; /* Azul */
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .conteudo {
+      text-align: center;
+    }
+    .titulo {
+      color: #fff; /* Branco */
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+    .subtitulo {
+      color: #fff; /* Branco */
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+    .imagem {
+      width: 200px; /* Largura da imagem */
+      height: 200px; /* Altura da imagem */
+      background-color: #fff; /* Branco */
+      border-radius: 10px;
+      margin: 0 auto;
+      cursor: pointer;
+    }
+    .mensagem {
+      color: #fff; /* Branco */
+      font-size: 24px;
+      opacity: 0;
+      transition: opacity 0.5s;
+    }
+    .mensagem.visivel {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  <div class="conteudo">
+    <h1 class="titulo">Facebook2</h1>
+    <p class="subtitulo">Clique na imagem branca!</p>
+    <div class="imagem" onclick="mostrarMensagem()"></div>
+    <h1 class="mensagem" id="mensagem">Flamengo!</h1>
+  </div>
+
+  <script>
+    function mostrarMensagem() {
+      var mensagem = document.getElementById('mensagem');
+      mensagem.classList.add('visivel');
+      setTimeout(function() {
+        mensagem.classList.remove('visivel');
+      }, 3000);
+    }
+  </script>
+</body>
+</html>
